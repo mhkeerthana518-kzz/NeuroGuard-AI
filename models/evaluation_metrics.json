@@ -1,0 +1,121 @@
+{
+    "algorithm": "RandomForest",
+    "is_simulated": true,
+    "evaluation_source": "Synthetic Multi-Patient Demonstration Cohort",
+    "test_sample_count": 141,
+    "interictal_test_count": 94,
+    "preictal_test_count": 47,
+    "training_patient_count": 3,
+    "testing_patient_count": 1,
+    "eeg_only": {
+        "confusion_matrix": [
+            [
+                94,
+                0
+            ],
+            [
+                0,
+                47
+            ]
+        ],
+        "true_negatives": 94,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_positives": 47,
+        "sensitivity": 1.0,
+        "specificity": 1.0,
+        "precision": 1.0,
+        "f1_score": 1.0,
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "far_per_hour": 0.0,
+        "interictal_duration_hours": 0.065,
+        "false_alarms_count": 0,
+        "roc_curve": {
+            "fpr": [
+                0.0,
+                0.0,
+                0.0,
+                1.0
+            ],
+            "tpr": [
+                0.0,
+                0.9362,
+                1.0,
+                1.0
+            ]
+        },
+        "lead_time_min": null
+    },
+    "multimodal": {
+        "confusion_matrix": [
+            [
+                94,
+                0
+            ],
+            [
+                0,
+                47
+            ]
+        ],
+        "true_negatives": 94,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "true_positives": 47,
+        "sensitivity": 1.0,
+        "specificity": 1.0,
+        "precision": 1.0,
+        "f1_score": 1.0,
+        "accuracy": 1.0,
+        "roc_auc": 1.0,
+        "far_per_hour": 0.0,
+        "interictal_duration_hours": 0.065,
+        "false_alarms_count": 0,
+        "roc_curve": {
+            "fpr": [
+                0.0,
+                0.0,
+                0.0106,
+                1.0
+            ],
+            "tpr": [
+                0.0,
+                1.0,
+                1.0,
+                1.0
+            ]
+        },
+        "lead_time_min": null
+    },
+    "comparison": {
+        "sensitivity_diff": 0.0,
+        "specificity_diff": 0.0,
+        "precision_diff": 0.0,
+        "f1_diff": 0.0,
+        "far_diff": 0.0,
+        "is_multimodal_superior": false,
+        "conclusion": "Both models showed comparable performance on this evaluation split."
+    },
+    "feature_count_eeg": 84,
+    "feature_count_multimodal": 96,
+    "top_eeg_features": [
+        "EEG_F3_mean",
+        "EEG_F3_std",
+        "EEG_F3_var",
+        "EEG_F3_p2p",
+        "EEG_F3_rms",
+        "EEG_F3_skew",
+        "EEG_F3_kurt",
+        "EEG_F3_zcr"
+    ],
+    "top_multi_features": [
+        "EEG_F3_mean",
+        "EEG_F3_std",
+        "EEG_F3_var",
+        "EEG_F3_p2p",
+        "EEG_F3_rms",
+        "EEG_F3_skew",
+        "EEG_F3_kurt",
+        "EEG_F3_zcr"
+    ]
+}

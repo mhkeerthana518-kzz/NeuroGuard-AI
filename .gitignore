@@ -1,0 +1,19 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Generated files
+.DS_Store
+# All datasets and recordings
+data/

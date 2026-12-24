@@ -1,0 +1,11 @@
+[theme]
+primaryColor = "#00D2B4"
+backgroundColor = "#071326"
+secondaryBackgroundColor = "#0D1F38"
+textColor = "#FFFFFF"
+font = "sans serif"
+
+[server]
+headless = true
+maxUploadSize=3072
+maxMessageSize=1000
